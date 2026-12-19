@@ -18,8 +18,8 @@
 | ID | Requirement text | Implemented by | Test file | Implemented | Tested |
 | --- | --- | --- | --- | :---: | :---: |
 | **Milestone 1 · Foundation** | | | | | |
-| SF-001 | Provide an installable Python package exposing the `studyforge` command. | `pyproject.toml`; `src/studyforge/cli.py` | `tests/test_cli.py` | [ ] | [ ] |
-| SF-002 | Parse grouped CLI commands and provide helpful usage/errors for invalid input. | `src/studyforge/cli.py` | `tests/test_cli.py` | [ ] | [ ] |
+| SF-001 | Provide an installable Python package exposing the `studyforge` command. | `pyproject.toml`; `src/client/cli.py` | `tests/test_cli.py` | [ ] | [ ] |
+| SF-002 | Parse grouped CLI commands and provide helpful usage/errors for invalid input. | `src/client/cli.py` | `tests/test_cli.py` | [ ] | [ ] |
 | SF-003 | Accept a user-selected output directory and default to the current working directory. | `src/studyforge/workspace.py` | `tests/test_workspace.py` | [ ] | [ ] |
 | SF-004 | Build filesystem paths and normalize artifact names safely on Unix, macOS, and Windows. | `src/studyforge/paths.py` | `tests/test_paths.py` | [ ] | [ ] |
 | SF-005 | Create/update Markdown without silently overwriting existing user content. | `src/studyforge/storage.py` | `tests/test_storage.py` | [ ] | [ ] |
@@ -44,6 +44,15 @@
 | SF-020 | Keep generated learning artifacts in Markdown, with no required database, account or network connection. | `src/studyforge/storage.py`; `src/studyforge/templates.py` | `tests/test_offline_markdown.py` | [ ] | [ ] |
 | SF-021 | Allow output into an existing Git repository without changing Git settings or automating commits. | `src/studyforge/workspace.py` | `tests/test_git_compatibility.py` | [ ] | [ ] |
 | SF-022 | Verify supported behavior on Unix/Linux, macOS and Windows (32/64-bit where supported by the chosen Python runtime). | `.github/workflows/platform-tests.yml` (proposed); packaging docs | `tests/test_platform_smoke.py`; platform CI runs | [ ] | [ ] |
+
+### Milestone 1 Sub allocations:
+
+| ID | Requirement text | Allocation|  Implemented by | Test file | Implemented | Tested |
+| --- | --- | --- | --- | --- | :---: | :---: |
+| SF-005A |  The client shall support the option to create a new Discipline  | SF-005| `src/client/cli.py` | `test/client/cli.py` | [] | [] |
+| SF-005A1 |  The client shall support the option to create file structure for all other deliverables when creating a new Discipline | SF-005A | `src/client/cli.py` | `test/client/cli.py` | [] | [] |
+| SF-005A |  The client shall support the option to create a new Skill | SF-005| `src/client/cli.py` | `test/client/cli.py` | [] | [] |
+| SF-005A |  The client shall support the option to create a new Quest | SF-005| `src/client/cli.py` | `test/client/cli.py` | [] | [] |
 
 ## 🏁 Milestone exit criteria
 
